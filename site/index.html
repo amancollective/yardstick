@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yardstick: know if the release is on track, from your Jira estimates</title>
+  <meta name="description" content="Yardstick adds up story points or hours across your Jira epics, releases, sprints and board columns, and says whether each release is on track for its date. Free, open source, and you host it.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#0C2E7A">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body>
+  <header class="top">
+    <img src="logo.svg" alt="Yardstick" width="180" height="46">
+    <nav><a href="app/">Try the demo</a><a href="https://github.com/amancollective/yardstick#install-it">Install</a><a href="https://github.com/amancollective/yardstick">GitHub</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Is the release on track? <em>Ask the estimates.</em></h1>
+      <p>Every ticket has an estimate, but the moment someone asks "how much is left on this epic?" you're exporting to a spreadsheet. Yardstick adds up story points or hours across your epics, releases, sprints and board columns, and tells you plainly whether each release will make its date.</p>
+      <p class="cta"><a class="btn primary" href="app/">Try the demo</a><a class="btn" href="https://github.com/amancollective/yardstick#install-it">Install it</a></p>
+      <img class="shot" src="example.png" alt="Yardstick's Releases page: Release 4.2 is 58% done, 78 of 134 points, on track for its target date, with a marker showing where it should be by today, and three epics: Checkout redesign 34 of 48, Saved payment methods 18 of 52, Order history export 26 of 34.">
+    </section>
+    <section class="card">
+      <h2>What it does</h2>
+      <ul class="feats">
+        <li><b>Releases</b>Points (or hours) done and left, by estimate rather than ticket count, and whether it's on track for its date at the recent pace.</li>
+        <li><b>Epics</b>Done and left on every epic, and how many tickets have no estimate. Optionally written back onto the epic in Jira.</li>
+        <li><b>Sprint and board</b>The active sprint against where it should be by today, and a total for every board column.</li>
+        <li><b>Shared links</b>One release, read-only, for people who don't use Jira. Turn the link off any time.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>How it works</h2>
+      <ol class="flow">
+        <li><b>Run Yardstick</b> on your own server, with Docker or on Render.</li>
+        <li><b>Connect Jira Cloud</b> with your email and an API token from id.atlassian.com.</li>
+        <li><b>Pick your projects</b> and story points or hours. Yardstick syncs every 15 minutes, and no new fields or workflow are needed.</li>
+      </ol>
+<pre>docker run -d -p 8080:8080 -v yardstick-data:/data \
+  -e YARDSTICK_PASSWORD='choose-a-long-password' \
+  -e YARDSTICK_PUBLIC_URL='https://yardstick.yourcompany.com' \
+  yardstick</pre>
+    </section>
+    <section class="card">
+      <h2>Want help?</h2>
+      <p>Yardstick is made by Aman Dudeja. To get it set up on your Jira, or a report your stakeholders keep asking for, get in touch at <a href="https://amandudeja.com">amandudeja.com</a>.</p>
+    </section>
+  </main>
+  <footer class="foot">Yardstick is open source under the GNU AGPL, version 3. The demo's team, project and numbers are made up. Jira and Atlassian are trademarks of Atlassian; Yardstick isn't made by Atlassian or connected with it.</footer>
+</body>
+</html>
